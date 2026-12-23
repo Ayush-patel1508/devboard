@@ -41,6 +41,6 @@ jobs:
               with:
                   context: ./frontend\Dockerfile
                   push: true
-                  tags: ${{ vars.DOCKERHUB_USERNAME }}/netflix_clone-main:latest 
+                  tags: ${{ vars.DOCKERHUB_USERNAME }}/devboard-frontend:latest 
     
-            
+          
