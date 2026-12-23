@@ -20,10 +20,13 @@ jobs:
 
             - name: Install npm packages
               run: npm install 
+              working-directory: frontend
 
             - name: Run Linter 
               run: npm run lint 
+              working-directory: frontend
 
             - name: Run tests 
               run: npm run test 
+              working-directory: frontend
             
