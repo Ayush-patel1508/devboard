@@ -5,7 +5,7 @@ on:
         branches: [advanced]
 
 jobs:
-    fronted:
+    frontend:
         runs-on: ubuntu-latest
         steps:
             - name: Checkout Code
